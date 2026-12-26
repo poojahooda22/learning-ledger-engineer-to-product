@@ -43,7 +43,7 @@ This affects teams that drop databases often on a replicated cluster, such as on
 **Go Deeper**
 
 - [Commit 7a473b4 (primary source, 7 lines added)](https://github.com/postgres/postgres/commit/7a473b4)
-- [PostgreSQL docs: WAL internals, background on log and recovery](https://www.postgresql.org/docs/current/wal-internals.html)
+- [PostgreSQL source README on write-ahead logging and recovery](https://github.com/postgres/postgres/blob/master/src/backend/access/transam/README)
 
 ---
 
@@ -91,7 +91,7 @@ It lets web developers build sparse voxel grids, particle neighbor search and ve
 **Go Deeper**
 
 - [three.js PR #36139 (primary source)](https://github.com/mrdoob/three.js/pull/36139)
-- [WGSL specification: atomicCompareExchangeWeak](https://www.w3.org/TR/WGSL/#atomic-compare-exchange-weak)
+- [The merged commit, with the retry example in the TSL guide](https://github.com/mrdoob/three.js/commit/f2397b4)
 
 ---
 
